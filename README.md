@@ -20,28 +20,43 @@
 ## 🛠 Tech Stack
 
 ### Frontend
-[![](https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux)](https://skillicons.dev)
+<p>
+  <img src="https://skillicons.dev/icons?i=react" title="React" alt="React" />
+  <img src="https://skillicons.dev/icons?i=nextjs" title="Next.js" alt="Next.js" />
+  <img src="https://skillicons.dev/icons?i=ts" title="TypeScript" alt="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=js" title="JavaScript" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=tailwind" title="Tailwind CSS" alt="Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=redux" title="Redux" alt="Redux" />
+  <img src="https://skillicons.dev/icons?i=vite" title="Vite" alt="Vite" />
+</p>
 
 ### Backend & AI
-[![](https://skillicons.dev/icons?i=nodejs,python,fastapi,graphql)](https://skillicons.dev)
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs" title="Node.js" alt="Node.js" />
+  <img src="https://skillicons.dev/icons?i=python" title="Python" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=fastapi" title="FastAPI" alt="FastAPI" />
+  <img src="https://skillicons.dev/icons?i=graphql" title="GraphQL" alt="GraphQL" />
+</p>
+
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL" alt="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=mongodb" title="MongoDB" alt="MongoDB" />
+  <img src="https://skillicons.dev/icons?i=redis" title="Redis" alt="Redis" />
+</p>
 
 ### Cloud & DevOps
-[![](https://skillicons.dev/icons?i=azure,docker,kubernetes,git)](https://skillicons.dev)
+<p>
+  <img src="https://skillicons.dev/icons?i=azure" title="Azure" alt="Azure" />
+  <img src="https://skillicons.dev/icons?i=docker" title="Docker" alt="Docker" />
+  <img src="https://skillicons.dev/icons?i=kubernetes" title="Kubernetes" alt="Kubernetes" />
+  <img src="https://skillicons.dev/icons?i=git" title="Git" alt="Git" />
+  <img src="https://skillicons.dev/icons?i=vercel" title="Vercel" alt="Vercel" />
+</p>
 
----
-
-## 📊 GitHub Stats
-
-[![Shivani's GitHub stats](https://github-readme-stats.vercel.app/api?username=shivani-awasthi1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)](https://github.com/shivani-awasthi1)
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=shivani-awasthi1&theme=tokyonight&hide_border=true)](https://github.com/shivani-awasthi1)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shivani-awasthi1&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/shivani-awasthi1)
-
----
-
-## 📈 Contribution Graph
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=shivani-awasthi1&theme=tokyo-night)](https://github.com/shivani-awasthi1)
+### 🤖 AI & Automation
+- OpenAI API · Claude AI · Azure Speech-to-Text
+- GitHub Copilot · n8n AI Workflows · Prompt Engineering
 
 ---
 
@@ -68,13 +83,39 @@
 
 ---
 
-### 💬 ChatPM Pro
-> [portal.chatpmpro.com](https://portal.chatpmpro.com)
+### 🏙️ City Hunter
 
-**Tech:** `Next.js` `Node.js` `Power BI` `D3.js`
+**Tech:** `React` `Node.js` `TypeScript`
 
-- Enterprise project management chat platform
-- Embedded Power BI dashboards for real-time reporting
+- Location-based discovery platform
+- Dynamic search and filtering across city services
+
+---
+
+### 💼 YouChooseWork
+
+**Tech:** `React` `Next.js` `Node.js`
+
+- Freelance/gig marketplace platform
+- Smart job matching and profile management
+
+---
+
+### 🎙️ Improsay
+
+**Tech:** `React` `Node.js` `AI Integration`
+
+- AI-powered communication and presentation tool
+- Real-time feedback and improvement suggestions
+
+---
+
+### 🖨️ PrinterHub — GigCX Marketplace (Admin)
+
+**Tech:** `React` `Node.js` `TypeScript` `Dashboard`
+
+- Admin panel for GigCX print services marketplace
+- Order management, analytics, and vendor workflows
 
 ---
 
@@ -87,14 +128,27 @@
 
 ---
 
-## ⚡ Real-World Impact
+## ⚡ Real-World Impact (From Production Work)
 
-🚀 **7+ years** of production-grade frontend development  
-🏗️ Led **Micro-Frontend** architecture with pnpm + Turborepo  
-🤖 Built **AI automation pipelines** (n8n + Azure + OpenAI + Claude)  
-👥 Applications serving **10,000+ active users**  
-👨‍🏫 Mentored junior developers, led agile scrum ceremonies  
-📦 Shipped **5+ features per sprint** consistently  
+🚀 **5+ Enterprise Applications** shipped as Project Owner  
+👨‍💻 **10+ Production Client Projects** delivered end-to-end  
+👥 Applications serving **1,000+ active users**  
+⚡ **40–50% faster delivery** using AI-assisted workflows  
+🧠 Built **10+ AI automation pipelines** (n8n + LLMs)  
+📉 Reduced documentation time by **~70%**  
+👨‍🏫 Mentored **3–4 developers**, improving team velocity  
+🧑‍💼 Worked as **Team Lead** for a team of **7–8 members**  
+
+---
+
+## 🧠 Advanced Engineering Highlights
+
+🧩 Built an **AI Scrum Master Agent** (FastAPI + Bot Framework + state machine)  
+🤖 Developed **LLM-integrated platforms** (eBotify, AI automation workflows)  
+⚙️ Designed **micro-frontend + mono-repo architectures** (pnpm + Turborepo)  
+☁️ Deployed apps on **Azure + Vercel** with CI/CD pipelines  
+📊 Integrated **Power BI + D3.js dashboards** in production systems  
+🔍 Implemented **high-performance search** (Algolia + GraphQL)  
 
 ---
 
